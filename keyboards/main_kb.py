@@ -10,6 +10,10 @@ def get_main_keyboard() -> ReplyKeyboardMarkup:
         keyboard=[
             [KeyboardButton(text="➕ Добавить задачу")],
             [
+                KeyboardButton(text="▶️ Взять в работу"),
+                KeyboardButton(text="✅ Выполнить задачу"),
+            ],
+            [
                 KeyboardButton(text="📋 Список задач"),
                 KeyboardButton(text="📄 Скачать CSV"),
             ],
